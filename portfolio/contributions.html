@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>S&AI Contributions – Shreya Sahi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Shreya Sahi</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="skills.html">Skills</a>
+<a href="contributions.html">S&AI Contributions</a>
+<a href="projects.html">Projects</a>
+<a href="education.html">Education &amp; Achievements</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<h2>S&AI Open-Source Contributions</h2>
+<p>Verified pull-requests from the <a href="https://github.com/S-AI-Projects/materials" target="_blank">S-AI Materials</a> repository.</p>
+<table>
+  <thead>
+    <tr><th>Task ID</th><th>PR Link</th><th>Title</th><th>Description</th><th>Code Changes</th><th>Technical Rationale</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>R32-T031</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/62" target="_blank">#62</a></td>
+      <td>R32-T031: Add render_homepage regression tests</td>
+      <td>**Where to put new files:**
+
+- New files should go into a top-level subfolder, named after the article slug. For example: `my-awesome-article`
+
+**How to merge your changes:**
+
+1. [Make sure the CI code style tests all pass (+ run the automatic code formatter if necessary).](https://github.com/realpython/materials/blob/master/README.md)
+2. Find an RP Team member on Slack and ask them to review &amp; approve your PR.
+3. Once the PR has one positive ("approved") review, GitHub lets you merge the PR.
+4. 🎉</td>
+      <td>Added regression tests for render_homepage and documentation on file placement.</td>
+      <td>See PR description above for task overview and merge instructions.</td>
+    </tr>
+    <tr>
+      <td>R32-T032</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/63" target="_blank">#63</a></td>
+      <td>R32-T032: Define scraper supported input boundaries</td>
+      <td>Summary
+- Added boundary tests for the BeautifulSoup scraper.
+- Covered empty results, minimal valid job cards, and case-insensitive matching.
+- Added a focused test runner and execution evidence.
+
+Tests
+- `python3 work/R32-T032/check.py`
+- 3 tests passed.</td>
+      <td>Added boundary tests for BeautifulSoup scraper and test runner.</td>
+      <td>Added tests to ensure scraper handles edge cases and provided evidence of successful test execution.</td>
+    </tr>
+    <tr>
+      <td>R32-T033</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/64" target="_blank">#64</a></td>
+      <td>R32-T033: Add make_table independent reference tests and documentation</td>
+      <td>## Summary
+- Added independent reference testing for  in .
+- Enumerated and validated 22 representative input cases covering empty boundaries, styling thresholds (±5.0%, ±5.1%), ordering, float volume formatting, and input immutability.
+- Mocked external I/O ( at import time and  clock calls) for deterministic test isolation.
+- Created independent checker  and native unit tests .
+- Added representative input/output documentation to  docstring.
+- All 22 checker tests and 23 native tests pass; Ruff format and check cleanly.
+
+## Test Results
+- === Running R32-T033 Independent Checker ===
+... (all tests passed)</td>
+      <td>Added independent reference tests and documentation for make_table.</td>
+      <td>Provided extensive independent reference tests and documentation for make_table functionality.</td>
+    </tr>
+    <tr>
+      <td>R32-T034</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/65" target="_blank">#65</a></td>
+      <td>R32-T034: Add bookstore invariant property tests and documentation</td>
+      <td>## Summary
+- Added deterministic property and invariant tests for the bookstore project ().
+- Implemented and verified core system invariants across 100+ bounded valid operations using a fixed seed (seed=42):
+  1. Availability Invariant: $available(isbn) = on_hand(isbn) - reserved(isbn)$
+  2. Conservation and Boundedness: ...
+  ... (rest omitted for brevity)</td>
+      <td>Added invariant property tests and documentation for bookstore project.</td>
+      <td>Implemented comprehensive invariant tests to ensure bookstore system correctness.</td>
+    </tr>
+    <tr>
+      <td>R32-T035</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/66" target="_blank">#66</a></td>
+      <td>R32-T035: Make double verification repeatable</td>
+      <td>References #35
+
+## Summary
+- Add deterministic tests for `double()` covering zero, positive input, and repeatability.
+- Add a verification script that runs the focused pytest suite.
+- Document verification status and environment limitations.
+
+## Verification
+Pytest and Ruff have not been confirmed as passing. The available environment uses Python 3.9.6, while the project requires Python >3.14. These checks remain outstanding.</td>
+      <td>Added deterministic tests for double function and verification script.</td>
+      <td>Added deterministic tests for double function and noted verification status.</td>
+    </tr>
+    <tr>
+      <td>R32-T036</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/67" target="_blank">#67</a></td>
+      <td>R32-T036: Simplify one responsibility in print_at</td>
+      <td>**Where to put new files:**
+
+- New files should go into a top-level subfolder, named after the article slug. For example: `my-awesome-article`
+
+**How to merge your changes:**
+
+1. [Make sure the CI code style tests all pass (+ run the automatic code formatter if necessary).](https://github.com/realpython/materials/blob/master/README.md)
+2. Find an RP Team member on Slack and ask them to review &amp; approve your PR.
+3. Once the PR has one positive ("approved") review, GitHub lets you merge the PR.
+4. 🎉</td>
+      <td>Simplified print_at by reducing responsibility and improving clarity.</td>
+      <td>Refactored print_at to reduce responsibility and improve clarity.</td>
+    </tr>
+    <tr>
+      <td>R32-T037</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/74" target="_blank">#74</a></td>
+      <td>R32-T037: Add runnable SpaceRocks example</td>
+      <td>Adds a runnable SpaceRocks example with focused tests, expected inputs and outputs, and execution evidence.</td>
+      <td>Added runnable SpaceRocks example with tests and execution evidence.</td>
+      <td>Provided a runnable example and associated tests.</td>
+    </tr>
+    <tr>
+      <td>R32-T038</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/76" target="_blank">#76</a></td>
+      <td>R32-T038: Cover Sequence abstract instantiation failure</td>
+      <td>## Summary
+
+- Document the abstract contract of `Sequence` in `python-mixins-course/sequence.py` without changing its public interface or behavior.
+- Add focused tests covering the `TypeError` raised when attempting to instantiate the abstract `Sequence` class directly.
+- Verify that an empty concrete sequence and a normal sequence work correctly.
+- Verify that a valid concrete sequence can still be created and used after a failed direct instantiation.
+- Record test results, the exact test command, and tool versions in `work/R32-T038/results.txt`.
+
+## Validation
+
+- `.venv/bin/python work/R32-T038/check.py` — 4 tests passed.
+- `.venv/bin/python -m ruff check python-mixins-course/sequence.py work/R32-T038/check.py` — passed.
+- `git diff --check` — passed.
+
+The failure behavior comes from Python's abstract base class (`abc`) mechanism because `Sequence` declares abstract methods. No artificial exception handling or unsupported failure behavior has been introduced.
+
+Closes #38</td>
+      <td>Added documentation and tests for abstract Sequence instantiation errors.</td>
+      <td>Added documentation and tests for abstract Sequence instantiation errors.</td>
+    </tr>
+    <tr>
+      <td>R32-T039</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/78" target="_blank">#78</a></td>
+      <td>R32-T039: Measure get_price_with_tax work</td>
+      <td>## Summary
+- Added complexity documentation for `get_price_with_tax()` in `python-list-comprehension/map.py`.
+- Added focused regression tests for a single price, zero price, an ordinary price, and the sample price list.
+- Added a benchmark runner measuring 1,000, 10,000, and 100,000 prices over five repetitions per size.
+- Recorded benchmark results, Python/platform details, and complexity analysis in `work/R32-T039/results.txt`.
+
+## Complexity Analysis
+- A single call to `get_price_with_tax(price)` performs a fixed number of arithmetic operations: **O(1)** time.
+- Mapping over `n` prices takes **O(n)** time.
+- Materializing the results requires **O(n)** additional space.
+
+## Validation
+- Ran `python3 work/R32-T039/check.py`: all 4 tests passed.
+- Ran Ruff: all checks passed.
+- Ran `git diff --check`: passed.
+- Benchmark correctness was checked outside the timed interval for every measured input.
+- No timing thresholds were introduced.
+
+## Related Issue
+Closes #39</td>
+      <td>Added complexity docs, regression tests, and benchmark for get_price_with_tax.</td>
+      <td>Documented complexity and added regression tests and benchmarks for price calculation.</td>
+    </tr>
+    <tr>
+      <td>R32-T040</td>
+      <td><a href="https://github.com/S-AI-Projects/materials/pull/79" target="_blank">#79</a></td>
+      <td>R32-T040: Strengthen truncate regression tests</td>
+      <td>## Summary
+
+Strengthens the regression tests for `truncate()` in `python-rounding/rounding.py`.
+
+## Changes
+- Added parameterized tests covering positive, negative, zero, and decimal-place inputs.
+- Verified that truncation moves toward zero rather than rounding toward negative infinity.
+- Explicitly checks that the return value remains a `float`.
+- Added a focused test runner at `work/R32-T040/check.py`.
+- Added test and mutation evidence in `work/R32-T040/results.txt`.
+
+## Verification
+- Original implementation: **4 tests passed**.
+- Mutation test: a temporary `math.floor()` mutant failed the same regression test as expected.
+- Ruff checks passed.
+- Confirmed the original implementation remains unchanged.
+
+Closes #40</td>
+      <td>Enhanced regression tests for truncate function with parameterized cases and mutation testing.</td>
+      <td>Enhanced regression tests for truncate function ensuring correct behavior across edge cases.</td>
+    </tr>
+  </tbody>
+</table>
+</main>
+<footer>
+<p>&copy; 2026 Shreya Sahi</p>
+</footer>
+</body>
+</html>
