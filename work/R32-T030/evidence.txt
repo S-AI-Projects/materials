@@ -1,0 +1,49 @@
+=== Task R32-T030 Verification Evidence ===
+Target: top-python-game-engines/arcade/arcade_game.py (ArcadeGame)
+Task: Strengthen tests with mutation-resistant assertions
+Preconditions Verified: 9 source anchors confirmed
+Mutations Tested & Detected: M1 (< 3 -> <= 3), M3 (+= COIN_VALUE -> += 0), M4 (> COIN_COUNT -> >= COIN_COUNT)
+Native Unit Test Count: 17
+
+=== Native Unit Test Output ===
+test_assert_arcade_game_class_importable (test_arcade_game.TestArcadeGameMutationResistant)
+ArcadeGame class must be importable from arcade_game module. ... ok
+test_assert_arcade_game_has_required_methods (test_arcade_game.TestArcadeGameMutationResistant)
+ArcadeGame must expose all required public methods. ... ok
+test_assert_coin_count_constant (test_arcade_game.TestArcadeGameMutationResistant)
+COIN_COUNT constant must be 10 (game-over threshold). ... ok
+test_assert_coin_value_constant (test_arcade_game.TestArcadeGameMutationResistant)
+COIN_VALUE constant must be 10 (matches the game-design spec). ... ok
+test_assert_countdown_clamped_to_minimum_0_1 (test_arcade_game.TestArcadeGameMutationResistant)
+Countdown must be clamped to 0.1 when it would go below 0.1. ... ok
+test_assert_countdown_does_not_reduce_when_coins_at_3 (test_arcade_game.TestArcadeGameMutationResistant)
+Countdown MUST NOT reduce when coin count reaches 3 (= 3, not < 3). ... ok
+test_assert_countdown_not_clamped_when_exactly_0_1 (test_arcade_game.TestArcadeGameMutationResistant)
+When countdown would become exactly 0.1 it should NOT be clamped. ... ok
+test_assert_countdown_reduces_when_coins_at_2 (test_arcade_game.TestArcadeGameMutationResistant)
+Countdown MUST reduce when coin count goes from 1 to 2 (still < 3). ... ok
+test_assert_countdown_reduces_when_coins_below_3 (test_arcade_game.TestArcadeGameMutationResistant)
+Countdown MUST reduce when coin count goes from 0 to 1 (< 3). ... ok
+test_assert_game_over_when_coins_exceed_coin_count (test_arcade_game.TestArcadeGameMutationResistant)
+Game-over must trigger when coin count is COIN_COUNT + 1. ... ok
+test_assert_mutation_m1_detected_at_boundary_3 (test_arcade_game.TestArcadeGameMutationResistant)
+Key input that distinguishes original ``< 3`` from mutant ``<= 3``. ... ok
+test_assert_mutation_m4_detected_at_boundary_coin_count (test_arcade_game.TestArcadeGameMutationResistant)
+Key input distinguishing original ``> COIN_COUNT`` from ``>= COIN_COUNT``. ... ok
+test_assert_no_game_over_when_coins_below_limit (test_arcade_game.TestArcadeGameMutationResistant)
+Game-over must NOT trigger when coin count is below COIN_COUNT. ... ok
+test_assert_no_game_over_when_coins_equal_coin_count (test_arcade_game.TestArcadeGameMutationResistant)
+Game-over must NOT trigger when coin count equals exactly COIN_COUNT. ... ok
+test_assert_score_accumulates_across_multiple_coins (test_arcade_game.TestArcadeGameMutationResistant)
+Score accumulates correctly over multiple coin pickups. ... ok
+test_assert_score_increases_by_coin_value_per_hit (test_arcade_game.TestArcadeGameMutationResistant)
+Score must increase by exactly COIN_VALUE (10) per collected coin. ... ok
+test_assert_score_unchanged_with_no_coins_hit (test_arcade_game.TestArcadeGameMutationResistant)
+Score must stay at 0 when no coins are collected. ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK
+
+Verification Result: SUCCESS (Exit Code 0)

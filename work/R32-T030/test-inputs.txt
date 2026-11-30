@@ -1,0 +1,20 @@
+# Source Precondition Anchors & Line Numbers (arcade_game.py):
+Line 31: COIN_COUNT = 10  # Game-over threshold constant
+Line 34: COIN_VALUE = 10  # Coin value constant
+Line 38: class ArcadeGame(arcade.Window):  # ArcadeGame class definition
+Line 54: self.coin_countdown = 2.5  # Initial coin countdown timer
+Line 55: self.coin_interval = 0.1  # Coin countdown decrement interval
+Line 108: if len(self.coins) < 3:  # Boundary for reducing countdown
+Line 112: if self.coin_countdown < 0.1:  # Floor boundary for coin countdown
+Line 151: self.score += COIN_VALUE  # Score accumulation per coin
+Line 160: if len(self.coins) > COIN_COUNT:  # Game-over condition threshold
+
+# Test Inputs Matrix:
+1. Smallest valid input (coins spawned): len(coins) = 1 (empty -> 1 coin)
+2. Ordinary input (coins spawned): len(coins) = 2 (1 coin -> 2 coins)
+3. Boundary input (countdown reduction): len(coins) = 3 (2 coins -> 3 coins, strict < 3 boundary)
+4. Floor boundary input (countdown clamp): countdown = 0.15 -> 0.05 (clamped to 0.1 minimum)
+5. Smallest valid input (coin collision): coins_hit = [coin_1] (single pickup)
+6. Ordinary input (coin collision): coins_hit = [coin_1, coin_2, coin_3] (3 pickups)
+7. Boundary input (game-over): len(coins) = COIN_COUNT (10 coins, strict > boundary, not game-over)
+8. Game-over trigger input: len(coins) = COIN_COUNT + 1 (11 coins, triggers game-over)
