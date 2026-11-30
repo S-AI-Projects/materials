@@ -1,0 +1,13 @@
+# Actual Results:
+1. 1 coin: countdown reduced (2.5 -> 2.4) | Status: PASS
+2. 2 coins: countdown reduced (2.5 -> 2.4) | Status: PASS
+3. 3 coins: countdown unchanged (2.5 == 2.5) | Status: PASS
+4. Countdown clamp: clamped to 0.1 | Status: PASS
+5. Single coin pickup: score = 10 | Status: PASS
+6. Multiple coin pickup (3 coins): score = 30 | Status: PASS
+7. 10 coins: _game_over = False | Status: PASS
+8. 11 coins: _game_over = True | Status: PASS
+9. Mutant M1: correctly detected and failed assertion | Status: PASS
+10. Mutant M4: correctly detected and failed assertion | Status: PASS
+11. Mutant M3: correctly detected and failed assertion | Status: PASS
+Native unit tests: 17 passed | Status: PASS

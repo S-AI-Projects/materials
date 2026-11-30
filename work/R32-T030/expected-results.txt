@@ -1,0 +1,12 @@
+# Expected Results (Independently Calculated):
+1. 1 coin: countdown reduces by 0.1 (2.5 -> 2.4) [1 < 3 holds]
+2. 2 coins: countdown reduces by 0.1 (2.4 -> 2.3) [2 < 3 holds]
+3. 3 coins: countdown does NOT reduce (remains unchanged) [3 < 3 is False]
+4. Clamping: countdown clamped to minimum 0.1 when reduction would result in < 0.1
+5. 1 coin collected: score increases by exactly COIN_VALUE (10)
+6. 3 coins collected: score increases by exactly 3 * COIN_VALUE (30)
+7. len(coins) == 10: _game_over is False [10 > 10 is False]
+8. len(coins) == 11: _game_over is True [11 > 10 is True]
+9. Mutant M1 (<= 3): FAILS test_assert_mutation_m1_detected_at_boundary_3
+10. Mutant M4 (>= 10): FAILS test_assert_mutation_m4_detected_at_boundary_coin_count
+11. Mutant M3 (+= 0): FAILS test_assert_score_increases_by_coin_value_per_hit
